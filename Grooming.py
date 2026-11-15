@@ -4,7 +4,7 @@ import numpy as np
 import altair as alt
 from PIL import Image
 
-@st.cache(allow_output_mutation=True)
+@st.cache_data
 
 def load_data(filename):
     data = pd.read_excel(filename)
