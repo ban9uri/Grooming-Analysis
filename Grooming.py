@@ -504,13 +504,13 @@ validate every automated sentiment label.
 col3, col4 = st.columns(2)
 with col3:
     image1 = Image.open("img/youtube_positive_wordcloud.png")
-    st.image(image1, caption="Figure 1. Word cloud for comments classified as positive")
+    st.image(image1, caption="Figure 12. Word cloud for comments classified as positive")
     st.caption(
         "Source: PRAN, ‘화장하는 남자, 그게 뭐 어때서?’ Positive-classified comments: n=500."
     )
 with col4:
     image2 = Image.open("img/youtube_negative_wordcloud.png")
-    st.image(image2, caption="Figure 2. Word cloud for comments classified as negative")
+    st.image(image2, caption="Figure 13. Word cloud for comments classified as negative")
     st.caption(
         "Source: PRAN, ‘화장하는 남자, 그게 뭐 어때서?’ Negative-classified comments: n=150."
     )
@@ -542,13 +542,13 @@ visualized frequently occurring terms as word clouds.
 col5, col6 = st.columns(2)
 with col5:
     image3 = Image.open("img/dc wordcloud.png")
-    st.image(image3, caption="Figure 3. DC Inside word cloud")
+    st.image(image3, caption="Figure 14. DC Inside word cloud")
     st.caption(
         "Source: DC Inside search results for ‘남자 관리’ (men's appearance management), sorted by relevance; n=1,000."
     )
 with col6:
     image4 = Image.open("img/twitter wordcloud.png")
-    st.image(image4, caption="Figure 4. Twitter word cloud")
+    st.image(image4, caption="Figure 15. Twitter word cloud")
     st.caption(
         "Source: Twitter search results for 남자 + (화장 OR 외모 관리 OR 자기 관리); n=2,000."
     )
@@ -603,7 +603,7 @@ st.markdown("###### Marketing language in skincare and makeup listings")
 col7, col8 = st.columns(2)
 with col7:
     image5 = Image.open("img/skincare wordcloud.png")
-    st.image(image5, caption="Figure 5. Men's skincare product-name word cloud")
+    st.image(image5, caption="Figure 16. Men's skincare product-name word cloud")
     st.caption(
         "Source: Coupang. Sample: Product names of the 120 selected top-selling men's skincare products."
     )
@@ -612,7 +612,7 @@ with col7:
     )
 with col8:
     image6 = Image.open("img/makeup wordcloud.png")
-    st.image(image6, caption="Figure 6. Men's makeup product-description word cloud")
+    st.image(image6, caption="Figure 17. Men's makeup product-description word cloud")
     st.caption(
         "Source: Coupang. Sample: Description text from the 15 selected top-selling men's makeup products."
     )
@@ -655,7 +655,7 @@ st.markdown("###### High- and low-rated product reviews")
 col9, col10 = st.columns(2)
 with col9:
     image7 = Image.open("img/cosmetic_star45.png")
-    st.image(image7, caption="Figure 7. Word cloud for four- and five-star reviews")
+    st.image(image7, caption="Figure 18. Word cloud for four- and five-star reviews")
     st.caption(
         "Source: Coupang. Sample: Reviews from five selected top-selling men's makeup products."
     )
@@ -665,7 +665,7 @@ with col9:
     )
 with col10:
     image8 = Image.open("img/cosmetic_star12.png")
-    st.image(image8, caption="Figure 8. Word cloud for one- and two-star reviews")
+    st.image(image8, caption="Figure 19. Word cloud for one- and two-star reviews")
     st.caption(
         "Source: Coupang. Sample: Reviews from five selected top-selling men's makeup products."
     )
