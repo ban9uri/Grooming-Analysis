@@ -720,8 +720,3 @@ context or identify the demographic identity of each author.
 """
 )
 
-st.caption(
-    "This English portfolio edition preserves the original team's datasets and visual assets while "
-    "revising the wording to distinguish observed patterns from broader causal claims. Korean words "
-    "remain in the original word-cloud images; selected English translations are provided in the captions."
-)
