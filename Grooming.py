@@ -89,7 +89,11 @@ st.header("Market Growth, Online Attitudes, and Marketing Language")
 st.markdown(
     """
 ---
-**Data Journalism Team 11:** Ga Yeon Kim, Mingyu Ahn, and Jin Jang
+**Team Project**
+
+**Data Journalism Team 11:** Ga Yeon Kim, Mingyu Ahn, and Jin Jang  
+
+**My Role:** I was responsible for planning the overall research workflow, conducting sentiment analysis, and writing the final report.
 ---
 """
 )
