@@ -390,40 +390,42 @@ st.line_chart(
 )
 st.caption("**Figure 7.** Source: Euromonitor. Unit: KRW 100 million.")
 
-if st.button("View selected international market trends"):
-    st.markdown(
-        """
+st.markdown(
+    """
 ###### Selected international men's grooming markets
 
 The charts compare the market-size series used in the original project for the United States,
 Brazil, Japan, and China.
 """
+)
+
+col1, col2 = st.columns(2)
+
+with col1:
+    world_data1 = load_data("data/아메리카.xlsx").rename(
+        columns={"year": "Year", "브라질": "Brazil", "미국": "United States"}
     )
-    col1, col2 = st.columns(2)
-    with col1:
-        world_data1 = load_data("data/아메리카.xlsx").rename(
-            columns={"year": "Year", "브라질": "Brazil", "미국": "United States"}
-        )
-        world_data1["Year"] = world_data1["Year"].astype(str)
-        st.line_chart(
-            world_data1,
-            x="Year",
-            y=["Brazil", "United States"],
-            height=500,
-        )
-        st.caption("**Figure 8.** Source: Euromonitor. Unit: USD million.")
-    with col2:
-        world_data2 = load_data("data/동아시아.xlsx").rename(
-            columns={"year": "Year", "일본": "Japan", "중국": "China"}
-        )
-        world_data2["Year"] = world_data2["Year"].astype(str)
-        st.line_chart(
-            world_data2,
-            x="Year",
-            y=["Japan", "China"],
-            height=500,
-        )
-        st.caption("**Figure 9.** Source: Euromonitor. Unit: USD million.")
+    world_data1["Year"] = world_data1["Year"].astype(str)
+    st.line_chart(
+        world_data1,
+        x="Year",
+        y=["Brazil", "United States"],
+        height=500,
+    )
+    st.caption("**Figure 8.** Source: Euromonitor. Unit: USD million.")
+
+with col2:
+    world_data2 = load_data("data/동아시아.xlsx").rename(
+        columns={"year": "Year", "일본": "Japan", "중국": "China"}
+    )
+    world_data2["Year"] = world_data2["Year"].astype(str)
+    st.line_chart(
+        world_data2,
+        x="Year",
+        y=["Japan", "China"],
+        height=500,
+    )
+    st.caption("**Figure 9.** Source: Euromonitor. Unit: USD million.")
 
 st.subheader("")
 
