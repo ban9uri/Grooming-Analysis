@@ -720,3 +720,11 @@ context or identify the demographic identity of each author.
 """
 )
 
+st.divider()
+
+st.markdown(
+    """
+**Interactive Streamlit Project:**  
+[https://ban9uri-grooming-analysis-grooming-m7aujk.streamlit.app/](https://ban9uri-grooming-analysis-grooming-m7aujk.streamlit.app/)
+"""
+)
